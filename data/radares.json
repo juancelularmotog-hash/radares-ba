@@ -1,5 +1,5 @@
 {
- "generado": "2026-11-23T22:23:37+00:00",
+ "generado": "2026-11-30T23:34:39+00:00",
  "fuentes": [
   {
    "id": "CABA",
@@ -28,7 +28,7 @@
   {
    "id": "OSM",
    "url": "https://www.openstreetmap.org",
-   "cantidad": 712,
+   "cantidad": 711,
    "estado": "ok",
    "descartadosViejos": 334,
    "descartadosDudosos": 6
@@ -465,7 +465,7 @@
    "fuente": "ANSV",
    "sentido": "ambos",
    "detalle": "Controla los dos sentidos",
-   "vmaxFuente": "calle"
+   "vmaxFuente": "estimado"
   },
   {
    "id": "ansv--35.00175,-58.72047-velocidad",
@@ -1851,8 +1851,8 @@
    "dir": 265,
    "nombre": "AV. INDEPENDENCIA - 1668",
    "fuente": "CABA",
-   "dirInferida": true,
-   "vmaxFuente": "calle"
+   "vmaxFuente": "calle",
+   "dirInferida": true
   },
   {
    "id": "caba--34.61798,-58.43616-video",
@@ -1969,8 +1969,8 @@
    "dir": 243,
    "nombre": "AV. GAONA - 1852",
    "fuente": "CABA",
-   "dirInferida": true,
-   "vmaxFuente": "calle"
+   "vmaxFuente": "calle",
+   "dirInferida": true
   },
   {
    "id": "caba--34.61167,-58.38197-video",
@@ -2012,8 +2012,8 @@
    "dir": 264,
    "nombre": "AV. DE MAYO - 930",
    "fuente": "CABA",
-   "dirInferida": true,
-   "vmaxFuente": "calle"
+   "vmaxFuente": "calle",
+   "dirInferida": true
   },
   {
    "id": "caba--34.60833,-58.41484-velocidad",
@@ -2024,8 +2024,8 @@
    "dir": 60,
    "nombre": "AV. DÍAZ VÉLEZ - 3420",
    "fuente": "CABA",
-   "dirInferida": true,
-   "vmaxFuente": "calle"
+   "vmaxFuente": "calle",
+   "dirInferida": true
   },
   {
    "id": "caba--34.60751,-58.40442-video",
@@ -5842,14 +5842,15 @@
   },
   {
    "id": "osm-n180474730",
-   "lat": -34.593503,
-   "lon": -58.373811,
+   "lat": -34.593564,
+   "lon": -58.373867,
    "tipo": "semaforo",
    "vmax": null,
-   "dir": null,
+   "dir": 165,
    "nombre": "Avenida Leandro N. Alem",
    "fuente": "OSM",
-   "osmFecha": "2022-08-02"
+   "osmFecha": "2026-11-26",
+   "dirInferida": true
   },
   {
    "id": "osm-n13414762368",
@@ -6815,25 +6816,25 @@
   },
   {
    "id": "osm-n5523515740",
-   "lat": -34.383322,
-   "lon": -59.122933,
+   "lat": -34.383332,
+   "lon": -59.122964,
    "tipo": "velocidad",
    "vmax": 40,
    "dir": null,
    "nombre": "Ruta Provincial 47",
    "fuente": "OSM",
-   "osmFecha": "2021-10-13"
+   "osmFecha": "2026-11-28"
   },
   {
    "id": "osm-n2203161961",
-   "lat": -34.382849,
-   "lon": -59.122919,
+   "lat": -34.382807,
+   "lon": -59.122955,
    "tipo": "semaforo",
    "vmax": null,
    "dir": null,
    "nombre": "Ruta Provincial 47",
    "fuente": "OSM",
-   "osmFecha": "2021-10-14"
+   "osmFecha": "2026-11-28"
   },
   {
    "id": "osm-n988126328",
@@ -17238,12 +17239,8 @@
    "tramo": [
     [
      [
-      -34.47687,
-      -58.65971
-     ],
-     [
-      -34.47686,
-      -58.65943
+      -34.47677,
+      -58.66007
      ],
      [
       -34.47699,
@@ -17258,26 +17255,12 @@
    "otros": [
     [
      [
-      -34.47687,
-      -58.65971
+      -34.47677,
+      -58.66007
      ],
      [
-      -34.47771,
-      -58.66129
-     ]
-    ],
-    [
-     [
-      -34.47687,
-      -58.65971
-     ],
-     [
-      -34.47716,
-      -58.65864
-     ],
-     [
-      -34.47747,
-      -58.65786
+      -34.47723,
+      -58.65845
      ]
     ]
    ]
